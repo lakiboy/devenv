@@ -31,7 +31,6 @@ homebrew_cask_apps:
   - 1password
   - alfred
   - android-studio
-  - arc
   - brave-browser
   - bruno
   - chatgpt
@@ -44,6 +43,7 @@ homebrew_cask_apps:
   - gcloud-cli
   - ghostty
   - google-chrome
+  - google-gemini
   - istat-menus
   - jetbrains-toolbox
   - jiggler
@@ -85,7 +85,6 @@ homebrew_installed_packages:
   - hcloud
   - helm
   - helmfile
-  - hermes-agent
   - himalaya
   - htop
   - httpie
